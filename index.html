@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mapa Interativo com Geocodificação</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Buscador de Endereços no Mapa</h1>
+
+    <div class="container-busca">
+      <input
+        type="text"
+        id="endereco-input"
+        placeholder="Digite um endereço..."
+      />
+      <button onclick="buscarLocalizacao()">Buscar</button>
+    </div>
+
+    <div id="mapa"></div>
+
+    <!-- Carrega a configuração primeiro -->
+    <script src="config.js"></script>
+    <!-- Em seguida, nosso script principal que usará a configuração para carregar o mapa -->
+    <script src="java.js"></script>
+  </body>
+</html>
